@@ -23,14 +23,16 @@ Remember what caused Adam for the first time slip from doing the right thing.
 > you], as enemies to one another, and you will have upon the earth a
 > place of settlement and provision for a time."
 
-#### So giving any scope or consider any other as authority even partially will make us do wrong. 
+**So giving any scope or consider any other as authority even partially will make us do wrong.**
 
-Prophets never stated any wrong or mixed content claiming any authority like shatan. Rather they just
-passed the decrees as it is. So following them is following God. Now there is no prophet but we are blessed we have
-God's decrees compiled among us intact. 
-#### Should we allow any other contents (in the name of prophet or in the name of so called proven preserving methodology) that may create scopes to mix-up with decrees and become a false authority? 
-Is it not like creating a backdoor willingly for the shatan so that he can play with decrees and create false authority by giving false meaning to them. 
-#### Better we look first is there any decree given by God to preserve life style or day to day conversations of Prophets. If this is not than definitely we are not following the God's Authority but inclining toward a false authority again. 
-In short who permitted to preserve life style or day to day conversations of Prophets? If not God, we deny all other authority. 
+_Prophets never stated any wrong or mixed content claiming any authority like shatan. Rather they just passed the decrees as it is. So following them is following God. Now there is no prophet but we are blessed we have God's decrees compiled among us intact._
+
+**Should we allow any other contents (in the name of prophet or in the name of so called proven preserving methodology) that may create scopes to mix-up with decrees and become a false authority?**
+
+_Is it not like creating a backdoor willingly for the shatan so that he can play with decrees and create false authority by giving false meaning to them._
+
+**Better we look first is there any decree given by God to preserve life style or day to day conversations of Prophets. If this is not than definitely we are not following the God's Authority but inclining toward a false authority again.**
+
+_In short who permitted to preserve life style or day to day conversations of Prophets? If not God, we deny all other authority._
 
 
