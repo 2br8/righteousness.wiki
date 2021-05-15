@@ -1,4 +1,3 @@
-# Righteousness
 No Authority except God The Most Just.
 ## Why authority is the most important thing to do right?
 Remember what caused Adam for the first time slip from doing the right thing. 
