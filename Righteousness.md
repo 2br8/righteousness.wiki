@@ -4,20 +4,20 @@ Remember what caused Adam for the first time slip from doing the right thing.
 
 #### The first decree upon Adam (from his only Authority God) was:
 
-*[2:35] Sahih International*
+**[[2:35] Sahih International](https://tanzil.net/#2:35)**
 > And We said, "O Adam, dwell, you and your wife, in Paradise and eat
 > therefrom in [ease and] abundance from wherever you will. But do not
 > approach this tree, lest you be among the wrongdoers."
  
 #### But Shatan whispered to Adam with a false claim of some authority to guide him to eternity:  
 
-*[20:120] Sahih International*
+**[[20:120] Sahih International](https://tanzil.net/#20:120)**
 > Then Satan whispered to him; he said, "O Adam, shall I direct you to
 > the tree of eternity and possession that will not deteriorate?"
 
 #### And Adam inclined toward that false authority and slipped from his position.
 
-*[2:36] Sahih International*
+**[[2:36] Sahih International](https://tanzil.net/#2:36)**
 > But Satan caused them to slip out of it and removed them from that
 > [condition] in which they had been. And We said, "Go down, [all of
 > you], as enemies to one another, and you will have upon the earth a
